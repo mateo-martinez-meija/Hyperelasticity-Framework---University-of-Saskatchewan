@@ -1,6 +1,6 @@
 This folder contains the scripts for calculating the stress tensor in the Eulerian configuration considering the both the isotropic (matrix) and anisotropic (fibers) components for the Strain-Energy Density Function. In this case we will only consider the first anisotropic invariant I4.
 
-XRD Data: Clean_XRD_Data_180.xlsx
+XRD Data: XCNC_Clean_XRD_Data.csv --> X is either T or H. 
 Mechanical Data: Mechanical_data.xlsx
 
 Commands to retrieve the data (Example for HCNC-SF Data): 
