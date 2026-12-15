@@ -1,0 +1,18 @@
+This folder contains the scripts for calculating the stress tensor in the Eulerian configuration considering the both the isotropic (matrix) and anisotropic (fibers) components for the Strain-Energy Density Function. In this case we define m=2k+1 different fiber families that have their own invariant.
+
+Mechanical Data: Mechanical_data.xlsx
+
+Commands to retrieve the data (Example for HCNC-SF Data): 
+
+- MechDataHCNC = readtable("Mechanical_data.xlsx", "Sheet", "HCNC-SF", "Range","D3:E170");
+- MechDataHCNC_Perp = readtable("Mechanical_data.xlsx", "Sheet", "HCNC-SF", "Range","A3:B170")
+
+Command to obtain coefficients (Example for HCNC-SF Data with polynomial up to n = 3 and m = 5 fiber families):
+
+- [coeff,Error] = CNC_SF_PolyFit(MechDataHCNC,MechDataHCNC_Perp,3,5);
+
+The function CNC_SF_PolyFit will return the coefficients for a model with Mooney-Rivlin isotropic component and a Polynomial (degree n - defined as an argument) anisotropic component with m fiber families. In this folder, not need to integrate or use the XRD data since the function already calculates the desired fiber orientaions. Here we also graph the result of the fitted model with respect to the mechanical data.
+
+The function EvalStress3D_Full_I4 returns a list of Cauchy stress values for a given list of strain values given as an argument.  
+
+The function PolySEDFder_I4 defines the derivative of the anisotropic component of the strain-energy density function.
