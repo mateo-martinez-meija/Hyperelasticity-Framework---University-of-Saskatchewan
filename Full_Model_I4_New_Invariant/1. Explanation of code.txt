@@ -5,7 +5,7 @@ Mechanical Data: Mechanical_data.xlsx
 
 Commands to retrieve the data (Example for HCNC-SF Data): 
 
-- dataHCNC_SF = readtable("Clean_XRD_Data_180.xlsx", "Sheet", "HCNC", "Range","A2:B1889");
+- dataHCNC_SF = readtable("HCNC_Clean_XRD_Data.csv", "Sheet", "HCNC", "Range","A2:B1002");
 - MechDataHCNC = readtable("Mechanical_data.xlsx", "Sheet", "HCNC-SF", "Range","D3:E170");
 - MechDataHCNC_Perp = readtable("Mechanical_data.xlsx", "Sheet", "HCNC-SF", "Range","A3:B170")
 
